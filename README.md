@@ -11,12 +11,10 @@ Tunis, Tunisia · open to relocation
 ### 🤝 Open to
 - **Data engineering** roles
 - **Data security and privacy engineering** roles: securing pipelines, protecting personal data, cloud data security
-- **Security research collaborations**, especially applied cryptography, lightweight and post-quantum encryption, and securing data in motion
 
 ### 📊 Featured work
 - **[bookstore-lakehouse](https://github.com/AyaBouagga/bookstore-lakehouse)**: streaming lakehouse. Bookstore events flow through Kafka into Delta Lake tables built with PySpark Structured Streaming (bronze → silver → gold), with deduplication via MERGE and pseudonymisation of customer data.
 - **[weather-batch-pipeline](https://github.com/AyaBouagga/weather-batch-pipeline)**: daily batch ETL. Open-Meteo API → PostgreSQL → dbt models with data tests → orchestrated by Airflow, with Docker Compose and CI running a real dbt build.
-- **[AV-SecureBench](https://github.com/AyaBouagga/AV-SecureBenchP)** (Master's thesis): reproducible benchmark of 7 authenticated-encryption algorithms (AES-GCM, ChaCha20-Poly1305, Ascon, Xoodyak, Schwaemm) and post-quantum key exchange (ML-KEM, ML-DSA, HQC) on real autonomous-vehicle camera and LiDAR streams, validated against official NIST test vectors.
 - **[Terraform-aws](https://github.com/AyaBouagga/Terraform-aws)**: event ingestion on AWS (Lambda → OpenSearch), with the infrastructure defined as Terraform modules.
 
 ### 🛠️ Stack
