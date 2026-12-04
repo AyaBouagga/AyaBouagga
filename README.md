@@ -1,28 +1,29 @@
-<h1 align="center">👋 I'm Eya</h1>
+# Aya Bouagga
 
+**Data Engineer · Data Security · Python · SQL · Spark · Cloud**
+Tunis, Tunisia · open to relocation
 
+I build data pipelines and the cloud infrastructure they run on, batch and streaming, from ingestion to tested, analysis-ready data. Security is part of how I build: encrypted storage, least-privilege access, pseudonymised personal data and secret scanning in CI. My Master's research is on authenticated encryption and post-quantum key exchange for autonomous-vehicle data.
 
+### 🤝 Open to
+- **Data engineering** roles
+- **Data security and privacy engineering** roles: securing pipelines, protecting personal data, cloud data security
+- **Security research collaborations**, especially applied cryptography, lightweight and post-quantum encryption, and securing data in motion
 
+### 📊 Featured work
+- **[bookstore-lakehouse](https://github.com/AyaBouagga/bookstore-lakehouse)**: streaming lakehouse. Bookstore events flow through Kafka into Delta Lake tables built with PySpark Structured Streaming (bronze → silver → gold), with deduplication via MERGE and pseudonymisation of customer data.
+- **[weather-batch-pipeline](https://github.com/AyaBouagga/weather-batch-pipeline)**: daily batch ETL. Open-Meteo API → PostgreSQL → dbt models with data tests → orchestrated by Airflow, with Docker Compose and CI running a real dbt build.
+- **[AV-SecureBench](https://github.com/AyaBouagga/AV-SecureBenchP)** (Master's thesis): reproducible benchmark of 7 authenticated-encryption algorithms (AES-GCM, ChaCha20-Poly1305, Ascon, Xoodyak, Schwaemm) and post-quantum key exchange (ML-KEM, ML-DSA, HQC) on real autonomous-vehicle camera and LiDAR streams, validated against official NIST test vectors.
+- **[Terraform-aws](https://github.com/AyaBouagga/Terraform-aws)**: event ingestion on AWS (Lambda → OpenSearch), with the infrastructure defined as Terraform modules.
 
-<h3 align="center"> Software Engineer from Tunisia with expertise in software & data engineering,</h3>
+### 🛠️ Stack
+**Data:** Python, SQL, PySpark, Spark Structured Streaming, Delta Lake, Kafka, dbt, Apache Airflow, PostgreSQL
+**Security:** authenticated encryption (AEAD), post-quantum cryptography (liboqs), data pseudonymisation, IAM least privilege, secret scanning
+**Cloud & infrastructure:** AWS, Terraform, Docker, GitHub Actions, Linux, Git
 
-- 💬 Ask me about **Software & Data Engineering.**
+### 🚧 Currently building
+A cloud data lake on AWS: S3 + Glue + Athena, provisioned with Terraform, with encryption, least-privilege IAM and security scanning in CI
 
-- 🤝 Always open for cooperation
-
-- 📫 How to reach me **bouagga.eya@gmail.com**
-
-- ⚡ Fun fact **I enjoy turning complex data into actionable insights.**
-
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>  <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">  </a> </p>
-
+📫 bouagga.eya@gmail.com · [LinkedIn](https://www.linkedin.com/in/aya-bouagga/)
 ![Profile views](https://komarev.com/ghpvc/?username=AyaBouagga&label=Profile%20views&color=0e75b6&style=flat)
 
----
-
-### 🌐 **Connect with me**:
-- [LinkedIn](https://www.linkedin.com/in/aya-bouagga/)
