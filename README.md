@@ -1,4 +1,7 @@
 # Aya Bouagga
+![Profile views](https://komarev.com/ghpvc/?username=AyaBouagga&label=Profile%20views&color=0e75b6&style=flat)
+
+---
 
 **Data Engineer · Data Security · Python · SQL · Spark · Cloud**
 Tunis, Tunisia · open to relocation
@@ -25,5 +28,3 @@ Tunis, Tunisia · open to relocation
 A cloud data lake on AWS: S3 + Glue + Athena, provisioned with Terraform, with encryption, least-privilege IAM and security scanning in CI
 
 📫 bouagga.eya@gmail.com · [LinkedIn](https://www.linkedin.com/in/aya-bouagga/)
-![Profile views](https://komarev.com/ghpvc/?username=AyaBouagga&label=Profile%20views&color=0e75b6&style=flat)
-
