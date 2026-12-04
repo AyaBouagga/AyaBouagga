@@ -3,7 +3,7 @@
 **Data Engineer · Data Security · Python · SQL · Spark · Cloud**
 Tunis, Tunisia · open to relocation
 
-I build data pipelines and the cloud infrastructure they run on, batch and streaming, from ingestion to tested, analysis-ready data. Security is part of how I build: encrypted storage, least-privilege access, pseudonymised personal data and secret scanning in CI. My Master's research is on authenticated encryption and post-quantum key exchange for autonomous-vehicle data.
+
 
 ### 🤝 Open to
 - **Data engineering** roles
